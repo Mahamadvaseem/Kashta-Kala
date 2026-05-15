@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_furniture_table.xml
+    Vector drawable representing a dining/coffee table silhouette.
+    Used in the Design Catalog for table category items.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Table top surface -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M6,36 L6,46 Q6,48 8,48 L88,48 Q90,48 90,46 L90,36 Q90,34 88,34 L8,34 Q6,34 6,36 Z" />
+
+    <!-- Table top highlight edge -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M8,34 L88,34 Q90,34 90,36 L90,38 Q90,38 88,38 L8,38 Q6,38 6,36 Q6,34 8,34 Z" />
+
+    <!-- Left legs -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M16,48 L16,80 Q16,82 18,82 L22,82 Q24,82 24,80 L24,48 Z" />
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M10,75 L10,83 Q10,85 12,85 L28,85 Q30,85 30,83 L30,81 Q30,79 28,79 L12,79 Q10,79 10,75 Z" />
+
+    <!-- Right legs -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M72,48 L72,80 Q72,82 74,82 L78,82 Q80,82 80,80 L80,48 Z" />
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M66,75 L66,83 Q66,85 68,85 L84,85 Q86,85 86,83 L86,81 Q86,79 84,79 L68,79 Q66,79 66,75 Z" />
+
+    <!-- Center support beam -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M24,60 L72,60 Q74,60 74,62 L74,64 Q74,66 72,66 L24,66 Q22,66 22,64 L22,62 Q22,60 24,60 Z" />
+</vector>

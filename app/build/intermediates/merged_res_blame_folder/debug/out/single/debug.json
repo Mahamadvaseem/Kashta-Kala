@@ -1,0 +1,310 @@
+[
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_add.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\menu_bottom_nav_menu.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_bg_card_rounded.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\bg_card_rounded.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_bg_home_header.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\bg_home_header.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_fragment_portfolio.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\fragment_portfolio.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_item_furniture_card.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\item_furniture_card.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_calculator.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_calculator.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_activity_splash.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_furniture_sofa.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_furniture_sofa.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_camera.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_camera.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_activity_role_selection.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_role_selection.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ripple_primary.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ripple_primary.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_item_portfolio_card.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\item_portfolio_card.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_bg_result_card.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\bg_result_card.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_fragment_login.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_furniture_cabinet.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_furniture_cabinet.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\font_poppins_regular.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\font\\poppins_regular.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\xml_backup_rules.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_fragment_estimator.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\fragment_estimator.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_wood.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_wood.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_fragment_products.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\fragment_products.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_bg_image_placeholder.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\bg_image_placeholder.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_bg_header_overlay.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\bg_header_overlay.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_item_product.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_activity_main.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_item_featured_card.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\item_featured_card.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_fragment_catalog.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\fragment_catalog.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_activity_vendor_dashboard.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_vendor_dashboard.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-mdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_bg_chip_unselected.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\bg_chip_unselected.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\font_poppins_bold.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\font\\poppins_bold.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_splash_logo.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_splash_logo.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_delete.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "com.mindmatrix.kashtakala.app-merged_res-63:/layout_activity_splash.xml.flat",
+        "source": "com.mindmatrix.kashtakala.app-main-65:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-xhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_activity_add_portfolio.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_add_portfolio.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_bg_wood_pattern.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\bg_wood_pattern.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_furniture_chair.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_furniture_chair.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-xxxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_activity_add_product.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_add_product.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_share.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_share.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_furniture_bed.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_furniture_bed.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\xml_data_extraction_rules.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-xxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\font_poppins_medium.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\font\\poppins_medium.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_back.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_launcher_background.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_edit.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_bg_chip_selected.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\bg_chip_selected.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_home.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_fragment_home.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_catalog.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_catalog.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\color_nav_item_color.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\color\\nav_item_color.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_furniture_table.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_furniture_table.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_check.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_fragment_product_details.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\fragment_product_details.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\font_poppins_semibold.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\font\\poppins_semibold.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_search.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\mipmap-hdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_activity_furniture_detail.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_furniture_detail.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_item_estimate_card.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\item_estimate_card.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\drawable_ic_portfolio.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\drawable\\ic_portfolio.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\layout_activity_auth.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_auth.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-merged_res-63:\\navigation_nav_graph.xml.flat",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\navigation\\nav_graph.xml"
+    }
+]

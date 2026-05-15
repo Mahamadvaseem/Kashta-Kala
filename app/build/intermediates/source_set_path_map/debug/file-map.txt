@@ -1,0 +1,65 @@
+com.mindmatrix.kashtakala.app-room-runtime-2.6.1-0 D:\Gradle\caches\transforms-3\0005ed7d6e59721e72896d2df74314f2\transformed\room-runtime-2.6.1\res
+com.mindmatrix.kashtakala.app-navigation-common-2.7.6-1 D:\Gradle\caches\transforms-3\0290f92f78dfe66beec452e22602bf23\transformed\navigation-common-2.7.6\res
+com.mindmatrix.kashtakala.app-core-ktx-1.12.0-2 D:\Gradle\caches\transforms-3\06a8da7f4c58ab2bf3aaba1d9c66af0a\transformed\core-ktx-1.12.0\res
+com.mindmatrix.kashtakala.app-sqlite-framework-2.4.0-3 D:\Gradle\caches\transforms-3\0bc7374cdc08441ca5f9b992a128999e\transformed\sqlite-framework-2.4.0\res
+com.mindmatrix.kashtakala.app-browser-1.4.0-4 D:\Gradle\caches\transforms-3\0de6ceb34344dfc30847f7fdb5aa985a\transformed\browser-1.4.0\res
+com.mindmatrix.kashtakala.app-glide-4.16.0-5 D:\Gradle\caches\transforms-3\20d54e7576b35bb0194d51d768f42cb9\transformed\glide-4.16.0\res
+com.mindmatrix.kashtakala.app-savedstate-1.2.1-6 D:\Gradle\caches\transforms-3\21ebf1300bd6f5005d0b33d8a8f4bb1b\transformed\savedstate-1.2.1\res
+com.mindmatrix.kashtakala.app-window-1.0.0-7 D:\Gradle\caches\transforms-3\2aa66e59595332ad7ac4f28eaab41b53\transformed\window-1.0.0\res
+com.mindmatrix.kashtakala.app-coordinatorlayout-1.1.0-8 D:\Gradle\caches\transforms-3\2f94a879fc33b228dd33a7df24d79b33\transformed\coordinatorlayout-1.1.0\res
+com.mindmatrix.kashtakala.app-navigation-fragment-2.7.6-9 D:\Gradle\caches\transforms-3\3982bab278e362fa7aba8f0b5b56a3eb\transformed\navigation-fragment-2.7.6\res
+com.mindmatrix.kashtakala.app-emoji2-1.2.0-10 D:\Gradle\caches\transforms-3\3c60e28cea55b9d71c253afdd2f1a85d\transformed\emoji2-1.2.0\res
+com.mindmatrix.kashtakala.app-slidingpanelayout-1.2.0-11 D:\Gradle\caches\transforms-3\3d197db659dee31ab0a88b1fde858c95\transformed\slidingpanelayout-1.2.0\res
+com.mindmatrix.kashtakala.app-activity-ktx-1.8.2-12 D:\Gradle\caches\transforms-3\434489e6be1e1a386acba77a1a8f9322\transformed\activity-ktx-1.8.2\res
+com.mindmatrix.kashtakala.app-appcompat-1.6.1-13 D:\Gradle\caches\transforms-3\45bfb1c38057dd59e4d0c2b75d429f9b\transformed\appcompat-1.6.1\res
+com.mindmatrix.kashtakala.app-lifecycle-viewmodel-2.7.0-14 D:\Gradle\caches\transforms-3\478d002ef90e5094f19a5c0a87996b3f\transformed\lifecycle-viewmodel-2.7.0\res
+com.mindmatrix.kashtakala.app-lifecycle-viewmodel-savedstate-2.7.0-15 D:\Gradle\caches\transforms-3\538f02db6116abe6e27eda2d387e9fe0\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.mindmatrix.kashtakala.app-fragment-ktx-1.6.2-16 D:\Gradle\caches\transforms-3\569991d1a52901264dfbbcc0c9813e26\transformed\fragment-ktx-1.6.2\res
+com.mindmatrix.kashtakala.app-lifecycle-livedata-ktx-2.7.0-17 D:\Gradle\caches\transforms-3\5acf2df4378577283410598ac446fb4b\transformed\lifecycle-livedata-ktx-2.7.0\res
+com.mindmatrix.kashtakala.app-firebase-common-20.4.2-18 D:\Gradle\caches\transforms-3\5e64a48d9fcf9cea9a34961f784b3a83\transformed\firebase-common-20.4.2\res
+com.mindmatrix.kashtakala.app-navigation-ui-ktx-2.7.6-19 D:\Gradle\caches\transforms-3\6ac850ae56f978475c923ae81716eb87\transformed\navigation-ui-ktx-2.7.6\res
+com.mindmatrix.kashtakala.app-core-splashscreen-1.0.1-20 D:\Gradle\caches\transforms-3\76569ad219942f70182c747e87619d86\transformed\core-splashscreen-1.0.1\res
+com.mindmatrix.kashtakala.app-transition-1.4.1-21 D:\Gradle\caches\transforms-3\77634df19fd19346d0b6ddad48c8b6d2\transformed\transition-1.4.1\res
+com.mindmatrix.kashtakala.app-profileinstaller-1.3.1-22 D:\Gradle\caches\transforms-3\79a7e19bda7a258ecd67e2c8ab79c410\transformed\profileinstaller-1.3.1\res
+com.mindmatrix.kashtakala.app-material-1.11.0-23 D:\Gradle\caches\transforms-3\7f02c7223ffc82b79687b7d311246997\transformed\material-1.11.0\res
+com.mindmatrix.kashtakala.app-navigation-runtime-ktx-2.7.6-24 D:\Gradle\caches\transforms-3\7f9a2e44518f6bc2e207d8603baf1dcd\transformed\navigation-runtime-ktx-2.7.6\res
+com.mindmatrix.kashtakala.app-lifecycle-service-2.7.0-25 D:\Gradle\caches\transforms-3\80d7aa5a3048af82a2d927607561eee9\transformed\lifecycle-service-2.7.0\res
+com.mindmatrix.kashtakala.app-room-ktx-2.6.1-26 D:\Gradle\caches\transforms-3\87e647e97d9130748d9667c8d694aad3\transformed\room-ktx-2.6.1\res
+com.mindmatrix.kashtakala.app-annotation-experimental-1.3.0-27 D:\Gradle\caches\transforms-3\8f5d7d511193e1271112f85726c521db\transformed\annotation-experimental-1.3.0\res
+com.mindmatrix.kashtakala.app-lifecycle-process-2.7.0-28 D:\Gradle\caches\transforms-3\9332d335a4f72fbde5136f0698999766\transformed\lifecycle-process-2.7.0\res
+com.mindmatrix.kashtakala.app-sqlite-2.4.0-29 D:\Gradle\caches\transforms-3\9652a0fa9cc35109e74bbefb5a53e193\transformed\sqlite-2.4.0\res
+com.mindmatrix.kashtakala.app-activity-1.8.2-30 D:\Gradle\caches\transforms-3\99566585f296fc8cd449771fe8948bac\transformed\activity-1.8.2\res
+com.mindmatrix.kashtakala.app-lifecycle-runtime-2.7.0-31 D:\Gradle\caches\transforms-3\998956ef1553dc46ececebbb33f2c77c\transformed\lifecycle-runtime-2.7.0\res
+com.mindmatrix.kashtakala.app-lifecycle-livedata-core-2.7.0-32 D:\Gradle\caches\transforms-3\9fa712f0713a104ab116b5ec465f7d16\transformed\lifecycle-livedata-core-2.7.0\res
+com.mindmatrix.kashtakala.app-play-services-basement-18.3.0-33 D:\Gradle\caches\transforms-3\a2e4abb884e857361b39ac734488f9ff\transformed\play-services-basement-18.3.0\res
+com.mindmatrix.kashtakala.app-lifecycle-viewmodel-ktx-2.7.0-34 D:\Gradle\caches\transforms-3\a5dde56518407a4fb228708fa5c96d2c\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.mindmatrix.kashtakala.app-lifecycle-livedata-core-ktx-2.7.0-35 D:\Gradle\caches\transforms-3\a60fd588376168a81c92fdaad62b5c8e\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.mindmatrix.kashtakala.app-startup-runtime-1.1.1-36 D:\Gradle\caches\transforms-3\a9055e3beccd9861c08261cb3c93e287\transformed\startup-runtime-1.1.1\res
+com.mindmatrix.kashtakala.app-navigation-fragment-ktx-2.7.6-37 D:\Gradle\caches\transforms-3\b2deab404549e326677433bc659fbf34\transformed\navigation-fragment-ktx-2.7.6\res
+com.mindmatrix.kashtakala.app-cardview-1.0.0-38 D:\Gradle\caches\transforms-3\b3dbd06f0ab46515efa36d452d41ecdf\transformed\cardview-1.0.0\res
+com.mindmatrix.kashtakala.app-appcompat-resources-1.6.1-39 D:\Gradle\caches\transforms-3\b44b0a5c9db6336042327be240556f1c\transformed\appcompat-resources-1.6.1\res
+com.mindmatrix.kashtakala.app-navigation-common-ktx-2.7.6-40 D:\Gradle\caches\transforms-3\b88096f5e8a64cd968060b516e804a01\transformed\navigation-common-ktx-2.7.6\res
+com.mindmatrix.kashtakala.app-databinding-adapters-8.2.0-41 D:\Gradle\caches\transforms-3\b9547403dfb9ec227563a90c6b0414ab\transformed\databinding-adapters-8.2.0\res
+com.mindmatrix.kashtakala.app-viewpager2-1.0.0-42 D:\Gradle\caches\transforms-3\bf64c06b830011fb58f5ffd276e0f6f7\transformed\viewpager2-1.0.0\res
+com.mindmatrix.kashtakala.app-navigation-runtime-2.7.6-43 D:\Gradle\caches\transforms-3\cb89b0f7db6101bec0096966e5280017\transformed\navigation-runtime-2.7.6\res
+com.mindmatrix.kashtakala.app-play-services-base-18.1.0-44 D:\Gradle\caches\transforms-3\d4165ea9880ad79d00531e3d7e2466e6\transformed\play-services-base-18.1.0\res
+com.mindmatrix.kashtakala.app-savedstate-ktx-1.2.1-45 D:\Gradle\caches\transforms-3\d6cd0588db99a075220f39b667fba91d\transformed\savedstate-ktx-1.2.1\res
+com.mindmatrix.kashtakala.app-core-runtime-2.2.0-46 D:\Gradle\caches\transforms-3\e0aa4c420f57809fb7c9ba6c7dad9405\transformed\core-runtime-2.2.0\res
+com.mindmatrix.kashtakala.app-lifecycle-runtime-ktx-2.7.0-47 D:\Gradle\caches\transforms-3\e6c141e82bc5b853779b45a565b85d35\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.mindmatrix.kashtakala.app-fragment-1.6.2-48 D:\Gradle\caches\transforms-3\ed7c33d8ee3068fc2a43ea3eb167a506\transformed\fragment-1.6.2\res
+com.mindmatrix.kashtakala.app-lifecycle-livedata-2.7.0-49 D:\Gradle\caches\transforms-3\edad50e4afb83bd50c14d8c167e68bde\transformed\lifecycle-livedata-2.7.0\res
+com.mindmatrix.kashtakala.app-navigation-ui-2.7.6-50 D:\Gradle\caches\transforms-3\f1483c8cccbc072416dc00d00cd8d41f\transformed\navigation-ui-2.7.6\res
+com.mindmatrix.kashtakala.app-databinding-runtime-8.2.0-51 D:\Gradle\caches\transforms-3\f2726a4bdd9ca20c5c31ee760eb8087b\transformed\databinding-runtime-8.2.0\res
+com.mindmatrix.kashtakala.app-drawerlayout-1.1.1-52 D:\Gradle\caches\transforms-3\f4fff675029f3890673c448c354c4986\transformed\drawerlayout-1.1.1\res
+com.mindmatrix.kashtakala.app-coil-base-2.6.0-53 D:\Gradle\caches\transforms-3\f5b2de2036f9621d44a4adfd31f301d2\transformed\coil-base-2.6.0\res
+com.mindmatrix.kashtakala.app-recyclerview-1.1.0-54 D:\Gradle\caches\transforms-3\f6e31efcca8c2c8d2b1bfa783781b851\transformed\recyclerview-1.1.0\res
+com.mindmatrix.kashtakala.app-core-1.12.0-55 D:\Gradle\caches\transforms-3\fa57b02e83d2d84605fb74b01706a86d\transformed\core-1.12.0\res
+com.mindmatrix.kashtakala.app-emoji2-views-helper-1.2.0-56 D:\Gradle\caches\transforms-3\fc5ddb5c4b1e58664636f0392b295158\transformed\emoji2-views-helper-1.2.0\res
+com.mindmatrix.kashtakala.app-constraintlayout-2.1.4-57 D:\Gradle\caches\transforms-3\ffd0b4a383f6b6576e7083b2cb09489a\transformed\constraintlayout-2.1.4\res
+com.mindmatrix.kashtakala.app-res-58 D:\New folder (2)\KashtaKala\app\build\generated\res\processDebugGoogleServices
+com.mindmatrix.kashtakala.app-resValues-59 D:\New folder (2)\KashtaKala\app\build\generated\res\resValues\debug
+com.mindmatrix.kashtakala.app-packageDebugResources-60 D:\New folder (2)\KashtaKala\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.mindmatrix.kashtakala.app-packageDebugResources-61 D:\New folder (2)\KashtaKala\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.mindmatrix.kashtakala.app-merged_res-62 D:\New folder (2)\KashtaKala\app\build\intermediates\merged_res\debug
+com.mindmatrix.kashtakala.app-debug-63 D:\New folder (2)\KashtaKala\app\src\debug\res
+com.mindmatrix.kashtakala.app-main-64 D:\New folder (2)\KashtaKala\app\src\main\res

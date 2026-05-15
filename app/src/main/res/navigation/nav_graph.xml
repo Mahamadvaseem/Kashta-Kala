@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.mindmatrix.kashtakala.ui.customer.home.home.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/catalogFragment"
+        android:name="com.mindmatrix.kashtakala.ui.customer.catalog.catalog.CatalogFragment"
+        android:label="Catalog" />
+
+    <fragment
+        android:id="@+id/estimatorFragment"
+        android:name="com.mindmatrix.kashtakala.ui.customer.estimator.estimator.EstimatorFragment"
+        android:label="Estimator" />
+
+    <fragment
+        android:id="@+id/portfolioFragment"
+        android:name="com.mindmatrix.kashtakala.ui.customer.portfolio.portfolio.PortfolioFragment"
+        android:label="Portfolio" />
+
+    <fragment
+        android:id="@+id/productsFragment"
+        android:name="com.mindmatrix.kashtakala.ui.customer.catalog.catalog.ProductsFragment"
+        android:label="Products" />
+
+    <fragment
+        android:id="@+id/productDetailsFragment"
+        android:name="com.mindmatrix.kashtakala.ui.customer.catalog.catalog.ProductDetailsFragment"
+        android:label="Product Details" />
+
+</navigation>

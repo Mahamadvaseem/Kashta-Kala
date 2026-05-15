@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">240267033537</string>
+    <string name="google_api_key" translatable="false">AIzaSyBRnFrDRZ3EJZNGUxfVT55FrdGYDp0GLec</string>
+    <string name="google_app_id" translatable="false">1:240267033537:android:0ba4b0bbca504f6911cd40</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBRnFrDRZ3EJZNGUxfVT55FrdGYDp0GLec</string>
+    <string name="google_storage_bucket" translatable="false">kashtakala-5eb0c.firebasestorage.app</string>
+    <string name="project_id" translatable="false">kashtakala-5eb0c</string>
+</resources>

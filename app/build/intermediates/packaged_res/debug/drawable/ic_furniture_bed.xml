@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_furniture_bed.xml
+    Vector drawable representing a bed silhouette.
+    Used in the Design Catalog for bed category items.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Bed frame base -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M10,55 L10,76 Q10,80 14,80 L82,80 Q86,80 86,76 L86,55 Z" />
+
+    <!-- Headboard -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M10,20 L10,58 Q10,60 12,60 L24,60 Q26,60 26,58 L26,20 Q26,18 24,18 L12,18 Q10,18 10,20 Z" />
+
+    <!-- Footboard -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M70,40 L70,58 Q70,60 72,60 L84,60 Q86,60 86,58 L86,40 Q86,38 84,38 L72,38 Q70,38 70,40 Z" />
+
+    <!-- Mattress -->
+    <path
+        android:fillColor="#BCAAA4"
+        android:pathData="M26,44 L26,60 L70,60 L70,44 Q70,42 68,42 L28,42 Q26,42 26,44 Z" />
+
+    <!-- Pillow left -->
+    <path
+        android:fillColor="#EFEBE9"
+        android:pathData="M30,44 L30,56 Q30,58 32,58 L44,58 Q46,58 46,56 L46,44 Q46,42 44,42 L32,42 Q30,42 30,44 Z" />
+
+    <!-- Pillow right -->
+    <path
+        android:fillColor="#EFEBE9"
+        android:pathData="M50,44 L50,56 Q50,58 52,58 L64,58 Q66,58 66,56 L66,44 Q66,42 64,42 L52,42 Q50,42 50,44 Z" />
+
+    <!-- Blanket/cover -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M26,58 L26,74 Q26,76 28,76 L68,76 Q70,76 70,74 L70,58 Z" />
+
+    <!-- Legs -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M14,76 L14,86 L20,86 L20,76 Z" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M76,76 L76,86 L82,86 L82,76 Z" />
+</vector>

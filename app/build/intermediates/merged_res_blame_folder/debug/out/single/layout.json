@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\activity_add_portfolio.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_add_portfolio.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\activity_auth.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_auth.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\item_product.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\activity_vendor_dashboard.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_vendor_dashboard.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\fragment_products.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\fragment_products.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\fragment_estimator.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\fragment_estimator.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\activity_add_product.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_add_product.xml"
+    },
+    {
+        "merged": "com.mindmatrix.kashtakala.app-mergeDebugResources-62:/layout/activity_splash.xml",
+        "source": "com.mindmatrix.kashtakala.app-main-65:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\item_furniture_card.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\item_furniture_card.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\item_portfolio_card.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\item_portfolio_card.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\activity_role_selection.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_role_selection.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\fragment_product_details.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\fragment_product_details.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\activity_splash.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\fragment_home.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\fragment_login.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\item_estimate_card.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\item_estimate_card.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\fragment_portfolio.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\fragment_portfolio.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\activity_main.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\fragment_catalog.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\fragment_catalog.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\activity_furniture_detail.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\activity_furniture_detail.xml"
+    },
+    {
+        "merged": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-mergeDebugResources-62:\\layout\\item_featured_card.xml",
+        "source": "D:\\Gradle\\daemon\\8.2\\com.mindmatrix.kashtakala.app-main-65:\\layout\\item_featured_card.xml"
+    }
+]

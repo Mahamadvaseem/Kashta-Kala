@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="daily_tips">
+        <item>Measure furniture space before ordering.</item>
+        <item>Use quality wood for long durability.</item>
+        <item>Polish furniture regularly for better finish.</item>
+        <item>Keep wooden furniture away from water.</item>
+        <item>Choose designs based on room size.</item>
+    </string-array>
+
+    <string-array name="furniture_types">
+        <item>Chair</item>
+        <item>Table</item>
+        <item>Sofa</item>
+        <item>Bed</item>
+        <item>Cupboard</item>
+    </string-array>
+
+    <string-array name="wood_types">
+        <item>Teak Wood</item>
+        <item>Rose Wood</item>
+        <item>Plywood</item>
+        <item>Oak Wood</item>
+    </string-array>
+
+</resources>

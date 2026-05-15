@@ -1,0 +1,56 @@
+<resources>
+
+    <string name="app_name">KashtaKala</string>
+
+    <string name="project_name">Project Name</string>
+    <string name="client_name">Client Name</string>
+    <string name="project_description">Project Description</string>
+    <string name="project_cost">Project Cost</string>
+    <string name="completion_date">Completion Date</string>
+    <string name="save_project">Save Project</string>
+
+    <string name="catalog_title">Furniture Catalog</string>
+    <string name="catalog_subtitle">Explore modern wooden furniture</string>
+
+    <string name="search_hint">Search furniture</string>
+
+    <string name="estimator_title">Cost Estimator</string>
+    <string name="estimator_subtitle">Estimate your furniture budget</string>
+
+    <string name="furniture_type">Furniture Type</string>
+
+    <!-- Missing strings identified from build errors -->
+    <string name="enter_length">Length (inches)</string>
+    <string name="enter_width">Width (inches)</string>
+    <string name="enter_height">Height (inches)</string>
+    <string name="wood_type">Wood Type</string>
+    <string name="labor_days">Labor Days</string>
+    <string name="labor_rate">Labor Rate (per day)</string>
+    <string name="calculate">Calculate</string>
+    <string name="save_estimate">Save Estimate</string>
+    <string name="welcome_title">Welcome to KashtaKala</string>
+    <string name="welcome_subtitle">Crafting your vision in wood</string>
+    <string name="todays_tip">Today\'s Pro Tip</string>
+    <string name="recent_estimates">Recent Estimates</string>
+    <string name="view_all">View All</string>
+    <string name="no_estimates">No estimates found</string>
+    <string name="featured_designs">Featured Designs</string>
+
+    <!-- Bottom Navigation and Portfolio strings -->
+    <string name="nav_home">Home</string>
+    <string name="nav_catalog">Catalog</string>
+    <string name="nav_estimator">Estimator</string>
+    <string name="nav_portfolio">Portfolio</string>
+    <string name="portfolio_title">My Portfolio</string>
+    <string name="portfolio_subtitle">Showcase your best work</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+
+    <string name="estimate_saved">Estimate saved successfully</string>
+
+    <string name="delete">Delete</string>
+
+    <string name="confirm_delete">Are you sure you want to delete?</string>
+
+    <string name="cancel">Cancel</string>
+
+</resources>

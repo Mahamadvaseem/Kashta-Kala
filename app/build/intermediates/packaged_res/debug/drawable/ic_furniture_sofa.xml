@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_furniture_sofa.xml
+    Vector drawable representing a sofa/couch silhouette.
+    Used in the Design Catalog for sofa category items.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Sofa base/body -->
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M12,52 L12,68 Q12,72 16,72 L80,72 Q84,72 84,68 L84,52 Q84,48 80,48 L16,48 Q12,48 12,52 Z" />
+
+    <!-- Left armrest -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M8,44 L8,72 Q8,76 12,76 L20,76 L20,44 Q20,40 16,40 Q12,40 8,44 Z" />
+
+    <!-- Right armrest -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M88,44 L88,72 Q88,76 84,76 L76,76 L76,44 Q76,40 80,40 Q84,40 88,44 Z" />
+
+    <!-- Back cushion left -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M16,30 L16,50 Q16,52 18,52 L44,52 Q46,52 46,50 L46,30 Q46,28 44,28 L18,28 Q16,28 16,30 Z" />
+
+    <!-- Back cushion right -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M50,30 L50,50 Q50,52 52,52 L78,52 Q80,52 80,50 L80,30 Q80,28 78,28 L52,28 Q50,28 50,30 Z" />
+
+    <!-- Seat cushion left -->
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M16,52 L16,68 Q16,70 18,70 L44,70 Q46,70 46,68 L46,52 Z" />
+
+    <!-- Seat cushion right -->
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M50,52 L50,68 Q50,70 52,70 L78,70 Q80,70 80,68 L80,52 Z" />
+
+    <!-- Legs -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M18,72 L18,80 Q18,82 20,82 L22,82 Q24,82 24,80 L24,72 Z" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M72,72 L72,80 Q72,82 74,82 L76,82 Q78,82 78,80 L78,72 Z" />
+</vector>

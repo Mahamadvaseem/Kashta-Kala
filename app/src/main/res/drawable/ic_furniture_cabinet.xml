@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_furniture_cabinet.xml
+    Vector drawable representing a wardrobe/cabinet silhouette.
+    Used in the Design Catalog for cabinet category items.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Cabinet outer body -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M10,12 L10,84 Q10,86 12,86 L84,86 Q86,86 86,84 L86,12 Q86,10 84,10 L12,10 Q10,10 10,12 Z" />
+
+    <!-- Left door panel -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M14,14 L14,82 Q14,84 16,84 L46,84 Q48,84 48,82 L48,14 Q48,12 46,12 L16,12 Q14,12 14,14 Z" />
+
+    <!-- Right door panel -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M48,14 L48,82 Q48,84 50,84 L80,84 Q82,84 82,82 L82,14 Q82,12 80,12 L50,12 Q48,12 48,14 Z" />
+
+    <!-- Center divider line -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M46,10 L50,10 L50,86 L46,86 Z" />
+
+    <!-- Left door handle -->
+    <path
+        android:fillColor="#FF8F00"
+        android:pathData="M40,44 Q40,42 42,42 L44,42 Q46,42 46,44 L46,52 Q46,54 44,54 L42,54 Q40,54 40,52 Z" />
+
+    <!-- Right door handle -->
+    <path
+        android:fillColor="#FF8F00"
+        android:pathData="M50,44 Q50,42 52,42 L54,42 Q56,42 56,44 L56,52 Q56,54 54,54 L52,54 Q50,54 50,52 Z" />
+
+    <!-- Top shelf line -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M14,30 L82,30 Q82,30 82,32 L82,34 Q82,34 80,34 L16,34 Q14,34 14,32 Z" />
+
+    <!-- Bottom feet -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M14,84 L14,90 L22,90 L22,84 Z" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M74,84 L74,90 L82,90 L82,84 Z" />
+
+    <!-- Decorative top crown molding -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M8,10 L88,10 Q90,10 90,12 L90,14 Q90,16 88,16 L8,16 Q6,16 6,14 L6,12 Q6,10 8,10 Z" />
+</vector>
